@@ -20,6 +20,7 @@ A Python-based cybersecurity tool that monitors Windows Registry changes, detect
 
 Windows-Registry-Monitoring-System-Final/
 │
+
 ├── baseline/
 │   └── baseline.json
 │
