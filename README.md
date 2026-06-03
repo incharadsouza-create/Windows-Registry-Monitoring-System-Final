@@ -16,29 +16,6 @@ A Python-based cybersecurity tool that monitors Windows Registry changes, detect
 - JSON
 - Git & GitHub
 
-## Project Structure
-
-Windows-Registry-Monitoring-System-Final/
-│
-
-├── baseline/
-│   └── baseline.json
-│
-├── logs/
-│   └── registry_log.txt
-│
-├── reports/
-│   └── registry_report.txt
-│
-├── screenshots/
-│
-├── src/
-│   ├── main.py
-│   ├── integrity_checker.py
-│   ├── suspicious_detector.py
-│   └── logger.py
-│
-└── README.md
 
 ## How to Run
 
