@@ -1,0 +1,6 @@
+{
+    "OneDrive": "\"C:\\Program Files\\Microsoft OneDrive\\OneDrive.exe\" /background",
+    "RiotClient": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe --launch-background-mode",
+    "MicrosoftEdgeAutoLaunch_DFBC8765789BA85F9BD5BFAEC0F829BC": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --win-session-start",
+    "BraveSoftware Update": "\"C:\\Users\\Charvak\\AppData\\Local\\BraveSoftware\\Update\\1.3.361.151\\BraveUpdateCore.exe\""
+}
